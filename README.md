@@ -1106,6 +1106,8 @@
 ||2026/09|[为什么我认为 MySQL 比 PostgreSQL 集成 DuckDB 更加的优雅?](http://mysql.taobao.org/monthly/2026/09/02/)
 ||2026/10|[从 Volcano 到 Morsel：DuckDB 并行执行器的设计原理](http://mysql.taobao.org/monthly/2026/10/01/)
 ||2026/10|[树怎么变成一组流水线：DuckDB 的 Pipeline 切分](http://mysql.taobao.org/monthly/2026/10/02/)
+||2026/11|[DuckDB 向量化执行引擎：设计原理与内核实现](http://mysql.taobao.org/monthly/2026/11/01/)
+||2026/11|[TPC-H 百倍提速背后：拆解 PolarDB-PG 的 HTAP 能力体系](http://mysql.taobao.org/monthly/2026/11/02/)
 
 # 白话 MySQL Online DDL 2
 |分类|时间|标题|
